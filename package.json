@@ -43,7 +43,7 @@
     "@astrojs/check": "0.9.12",
     "@astrojs/markdown-remark": "^7.3.10",
     "@sentry/browser": "^11.17.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "dat.gui": "^0.7.9",
     "js-yaml": "^5.5.0",
     "katex": "^0.19.1",
